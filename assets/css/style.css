@@ -42,13 +42,13 @@ h1,h2,h3,h4,h5,h6 {
 	font-family: 'Dosis', sans-serif;
 }
 a {
-	color: #e66f69;
+	color: #ff5757;
 	transition: 0.4s ease all;
 	outline: none;
 }
 a:hover,a:active,a:focus{
 	text-decoration: none;
-	color: #e66f69;
+	color: #ff5757;
 	opacity: 0.9;
 	outline: none;
 }
@@ -95,7 +95,7 @@ a:hover,a:active,a:focus{
 /////////////////////////////////////////////////////////////////////*/
 
 header{
-	background: url(../images/bg.jpg) no-repeat;
+	background: url(../images/davidbg1.png) no-repeat;
 	background-size: cover;
 	background-attachment: fixed;
 	background-position: 50% -50px;
@@ -135,7 +135,7 @@ header{
 /////////////////////////////////////////////////////////////////////*/
 
 #navigation{
-	background: #111;
+	background: #ff5757;
 }
 .nav-wrap {
 	position: fixed;
@@ -235,7 +235,7 @@ header{
     transition: all 0.3s ease;
 }
 .service-wrap:hover i {
-    color: #e66f69;
+    color: #ff5757;
 }
 .service-wrap p {
     padding: 0px 40px;
@@ -287,7 +287,7 @@ header{
 	left: 0;
 	padding: 20px;
 	background: #111;
-	color: #e66f69;
+	color: #ff5757;
 }
 
 .port figcaption h3 {
@@ -389,7 +389,7 @@ header{
 /////////////////////////////////////////////////////////////////////*/
 
 #testimonial {
-    background: url(../images/parallax.jpg);
+    background: url(../images/davidbg2.png);
     padding: 80px 0px 80px 0px;
     color: #fff;
     background-attachment: fixed;
@@ -527,18 +527,15 @@ header{
 .facebook{
 	background-image: url(../images/facebook.png);
 }
-.twitter{
+/* .twitter{
 	background-image: url(../images/twitter.png);
-}
+} */
 .google-plus{
 	background-image: url(../images/google-plus.png);
 }
-.linkedin{
+/* .linkedin{
 	background-image: url(../images/linkedin.png);
-}
-.wordpress{
-	background-image: url(../images/wordpress.png);
-}
+} */
 
 
 /* ///////////////////////////////////////////////////////////////////// 
@@ -563,7 +560,7 @@ footer {
     text-align: right;
 }
 .designed a:hover {
-    color: #e66f69;
+    color: #ff5757;
 }
 
 
@@ -626,7 +623,7 @@ footer {
 @media all and (max-width: 991px) {
 
 	header{
-		background: url(../images/bg-small.jpg) no-repeat;
+		background: url(../images/davidbg1.png) no-repeat;
 		background-size: cover;
 		background-attachment: fixed;
 		background-position: 50% -50px;
